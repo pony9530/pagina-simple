@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<style>
+		:root{
+			--color-primary:#2196F3;
+			--color-secondary:#1976D2;
+			--color-hover:#64B5F6;
+			--color-text:#1976D2;
+		}
+		body{
+			margin: 0;
+			padding: 0;
+		}
+		header{
+			background-color: var(--color-secondary);
+		}
+		header h1{
+			color: white;
+			padding: 64px;
+			text-align: center;
+			margin: 0;
+		}
+		nav{
+			background-color: var(--color-primary);
+			position: sticky;
+			top: 0;
+		}
+		nav ul{
+			list-style-type: none;
+			margin: 0;
+			padding: 0;
+			display: flex;
+			justify-content: flex-start;
+			align-items: center;
+		}
+		nav ul li a{
+			color: white;
+			text-decoration: none;
+			font-size: 18px;
+			padding: 8px 16px;
+			display: block;
+		}
+		nav ul li a:hover{
+			background-color: var(--color-hover);
+		}
+		section{
+			min-height: 100vh;
+		}
+		section h2{
+			text-align: center;
+			color: var(--color-text);
+			margin: 0;
+			padding: 64px;
+		}
+		#servicios{
+			background-color: lightblue;
+		}
+		#nosotros{
+			background-color: lightcyan;
+		}
+		#contacto{
+			background-color: lightgray;
+		}
+		html{
+			scroll-behavior: smooth;
+		}
+	</style>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>pagina simple</title>
+</head>
+<body>
+	<header id="inicio">
+		<h1>Hola mundo</h1>
+	</header>
+	<nav>
+		<ul>
+			<li><a href="#inicio">Inicio</a></li>
+			<li><a href="#servicios">Servicios</a></li>
+			<li><a href="#nosotros">Nosotros</a></li>
+			<li><a href="#contacto">Contacto</a></li>
+		</ul>
+	</nav>
+	<section id="servicios">
+		<h2>Servicios</h2>
+	</section>
+	<section id="nosotros">
+		<h2>Nosotros</h2>
+	</section>
+	<section id="contacto">
+		<h2>Contacto</h2>
+	</section>
+</body>
+</html>
